@@ -1,0 +1,1 @@
+If you are interested in being part of Tenqido, put your name here. Your name should have two parts, with a space between the two parts. Post two links to two of your social media accounts. If you can be part of Tenqido, you will be contacted. 
